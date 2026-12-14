@@ -22,4 +22,4 @@ How often does a greedy sum in factorial base land exactly one below a factorial
 | :--- | :--- |
 | [Prime implicants · A109385](https://github.com/evch40/A109385-Prime-Implicant-Conjecture) | Can a symmetric Boolean function always attain the largest possible number of prime implicants? |
 | [Fibonacci numbers and Pascal’s triangle · A399743](https://github.com/evch40/A399743) | Can every $F_n$ be written as a signed sum of at most $\lceil n/3\rceil+2$ entries from row $n$, using each position at most once? |
-| [Visibility skylines · A401614](https://github.com/evch40/open-math-agents/tree/research/lean-work/research/a401614) | If each building’s height equals the number of other buildings it sees, must the minimum total height rise by at least two when a building is added, starting at $n \geq 1$? |
+| [Visibility skylines · A401614](https://github.com/evch40/OEIS-A401614-Skyline) | If each building’s height equals the number of other buildings it sees, must the minimum total height rise by at least two when a building is added, starting at $n \geq 1$? |
