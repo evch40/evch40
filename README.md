@@ -2,8 +2,6 @@
 
 Electrical engineering student at the **Georgia Institute of Technology**.
 
-I work on discrete mathematics and formal verification, with an interest in how combinatorial constructions can inform digital testing. A question that connects these interests is whether a single stream of bits can test a shift register before we know its width.
-
 ## Selected results
 
 ### [One binary test stream for every word length](https://github.com/evch40/Universal-binary-test-pattern-generation)
@@ -25,7 +23,3 @@ How often does a greedy sum in factorial base land exactly one below a factorial
 | [Prime implicants · A109385](https://github.com/evch40/A109385-Prime-Implicant-Conjecture) | Can a symmetric Boolean function always attain the largest possible number of prime implicants? |
 | [Fibonacci numbers and Pascal’s triangle · A399743](https://github.com/evch40/A399743) | Can every $F_n$ be written as a signed sum of at most $\lceil n/3\rceil+2$ entries from row $n$, using each position at most once? |
 | [Visibility skylines · A401614](https://github.com/evch40/open-math-agents/tree/research/lean-work/research/a401614) | If each building’s height equals the number of other buildings it sees, must the minimum total height rise by at least two when a building is added, starting at $n \geq 1$? |
-
-## Research practice
-
-I select the problems, direct the investigations and give mathematical guidance. AI agents assist with proof search, code and Lean formalization. The linked submissions track external review separately from the results checked in Lean.
