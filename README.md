@@ -4,6 +4,12 @@ Electrical engineering student at the **Georgia Institute of Technology**.
 
 ## Selected results
 
+### [Rational traces of sum-free sets at a singular continuum · Erdős 949](https://github.com/evch40/erdos-949-rational-traces)
+
+The paper characterizes finite patterns in a counterexample to Erdős’s avoidance assertion. For the symmetric sum-free set $S$ constructed at $\mathfrak c=\aleph_{\omega_1}$, a nonempty finite set $T$ has continuum many translates in $S$ exactly when its rational convex hull $P$ satisfies $(P-P)\cap S=\varnothing$. The pair $\lbrace 0,3t\rbrace$ with $t\in S$ distinguishes this criterion from the dyadic one for Neroli’s earlier construction. A separate Lean theorem gives a structural alternative for every sum-free subset of the reals.
+
+[Paper (PDF)](https://github.com/evch40/erdos-949-rational-traces/blob/main/paper/Rational-Traces.pdf) · [Main results](https://github.com/evch40/erdos-949-rational-traces#results-of-the-paper) · [Lean theorem](https://github.com/evch40/erdos-949-rational-traces/blob/main/lean/Solution.lean#L2718) · [Erdős Problem 949](https://www.erdosproblems.com/949)
+
 ### [One binary test stream for every word length](https://github.com/evch40/Universal-binary-test-pattern-generation)
 
 A single stream contains every $n$-bit word within its first $2^{n+1}$ bits for every positive $n$. The construction shares a short periodic segment between successive widths. A counting argument rules out concatenating cyclic de Bruijn blocks. The Lean proof covers all widths; a separate Python generator produces long prefixes.
