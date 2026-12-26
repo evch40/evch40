@@ -1,4 +1,4 @@
-![](nine-cycle.svg)
+![Waveforms, circuit and alternating nine-cycle](./signals-chip-9559ecb8.png)
 
 Hi, I'm Evyavan Choudhary. I study Electrical Engineering at the Georgia Institute of Technology.
 
