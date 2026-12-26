@@ -1,6 +1,6 @@
-![Evyavan Choudhary · Electrical Engineering at Georgia Tech](nine-cycle.svg)
+![](nine-cycle.svg)
 
-I’m an electrical engineering undergraduate at Georgia Tech.
+Hi, I'm Evyavan Choudhary. I study Electrical Engineering at the Georgia Institute of Technology.
 
 [**Math-Research**](https://github.com/evch40/Math-Research)　·　[Networks](#networks-and-information-theory)　·　[Signal processing](#signal-processing)　·　[Microelectronics](#microelectronics-and-circuits)　·　[Quantum optics](#quantum-optics)　·　[Discrete mathematics](#discrete-mathematics)
 
