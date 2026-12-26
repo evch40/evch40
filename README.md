@@ -1,4 +1,4 @@
-![Waveforms, circuit and alternating nine-cycle](./signals-chip-9559ecb8.png)
+![Sinc function with its zero crossings](./sinc-2400.png)
 
 Hi, I'm Evyavan Choudhary. I study Electrical Engineering at the Georgia Institute of Technology.
 
