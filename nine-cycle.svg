@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
+<title>Evyavan Choudhary · Electrical Engineering · Georgia Institute of Technology</title>
+<desc>An alternating nine-cycle with one vertex of mixed orientation marked in gold.</desc>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0b192d"/><stop offset="1" stop-color="#123549"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a5e1ed" stroke-width=".8" opacity=".18"/></pattern>
+</defs>
+<rect width="1200" height="260" rx="12" fill="url(#bg)"/>
+<path d="M760 0H1200V260H760Z" fill="url(#grid)"/>
+<path stroke="#e7b972" stroke-width="4" d="M58 56h54"/>
+<text x="132" y="63" fill="#93e5d9" font-family="Arial, sans-serif" font-size="18" font-weight="bold" letter-spacing="3.7">ELECTRICAL ENGINEERING</text>
+<text x="54" y="144" fill="#f6f7f1" font-family="Georgia, serif" font-size="71" letter-spacing="-2">Evyavan Choudhary</text>
+<text x="58" y="203" fill="#d0deea" font-family="Arial, sans-serif" font-size="27">Georgia Institute of Technology</text>
+<circle cx="978" cy="130" r="56" stroke="#79d8cf" fill="none" opacity=".24"/>
+<circle cx="978" cy="130" r="94" stroke="#79d8cf" fill="none" opacity=".24"/>
+<circle cx="978" cy="130" r="128" stroke="#79d8cf" fill="none" opacity=".24"/>
+<circle cx="978" cy="130" r="164" stroke="#79d8cf" fill="none" opacity=".24"/>
+<circle cx="978" cy="130" r="210" stroke="#79d8cf" fill="none" opacity=".24"/>
+<path d="M978,130 L978.00,-152.00" stroke="#b3dfea" opacity=".14"/>
+<path d="M978.00,36.00 L1020.57,51.49" stroke="#dcf4f6" stroke-width="3"/><path d="M1028.09,54.23 L1013.82,55.42 L1017.92,44.15Z" fill="#dcf4f6"/>
+<path d="M978,130 L1159.27,-86.02" stroke="#b3dfea" opacity=".14"/>
+<path d="M1038.42,57.99 L1061.07,97.22" stroke="#dcf4f6" stroke-width="3"/><path d="M1065.07,104.15 L1053.38,95.89 L1063.77,89.89Z" fill="#dcf4f6"/>
+<path d="M978,130 L1255.72,81.03" stroke="#b3dfea" opacity=".14"/>
+<path d="M1059.41,177.00 L1067.27,132.39" stroke="#dcf4f6" stroke-width="3"/><path d="M1068.66,124.51 L1072.31,138.35 L1060.50,136.27Z" fill="#dcf4f6"/>
+<path d="M978,130 L1222.22,271.00" stroke="#b3dfea" opacity=".14"/>
+<path d="M1059.41,177.00 L1024.70,206.12" stroke="#dcf4f6" stroke-width="3"/><path d="M1018.58,211.26 L1024.68,198.31 L1032.39,207.50Z" fill="#dcf4f6"/>
+<path d="M978,130 L1074.45,394.99" stroke="#b3dfea" opacity=".14"/>
+<path d="M945.85,218.33 L991.15,218.33" stroke="#dcf4f6" stroke-width="3"/><path d="M999.15,218.33 L986.15,224.33 L986.15,212.33Z" fill="#dcf4f6"/>
+<path d="M978,130 L881.55,394.99" stroke="#b3dfea" opacity=".14"/>
+<path d="M945.85,218.33 L911.15,189.21" stroke="#dcf4f6" stroke-width="3"/><path d="M905.02,184.07 L918.84,187.83 L911.12,197.02Z" fill="#dcf4f6"/>
+<path d="M978,130 L733.78,271.00" stroke="#b3dfea" opacity=".14"/>
+<path d="M885.43,113.68 L893.29,158.29" stroke="#dcf4f6" stroke-width="3"/><path d="M894.68,166.17 L886.52,154.41 L898.33,152.32Z" fill="#dcf4f6"/>
+<path d="M978,130 L700.28,81.03" stroke="#b3dfea" opacity=".14"/>
+<path d="M885.43,113.68 L908.08,74.45" stroke="#dcf4f6" stroke-width="3"/><path d="M912.08,67.52 L910.77,81.78 L900.38,75.78Z" fill="#dcf4f6"/>
+<path d="M978,130 L796.73,-86.02" stroke="#b3dfea" opacity=".14"/>
+<path d="M978.00,36.00 L935.43,51.49" stroke="#dcf4f6" stroke-width="3"/><path d="M927.91,54.23 L938.08,44.15 L942.18,55.42Z" fill="#dcf4f6"/>
+<circle cx="978.00" cy="36.00" r="9" fill="#ffca7b" stroke="#102c41" stroke-width="2"/>
+<circle cx="1038.42" cy="57.99" r="9" fill="#84e0d1" stroke="#102c41" stroke-width="2"/>
+<circle cx="1070.57" cy="113.68" r="9" fill="#d3e9ff" stroke="#102c41" stroke-width="2"/>
+<circle cx="1059.41" cy="177.00" r="9" fill="#84e0d1" stroke="#102c41" stroke-width="2"/>
+<circle cx="1010.15" cy="218.33" r="9" fill="#d3e9ff" stroke="#102c41" stroke-width="2"/>
+<circle cx="945.85" cy="218.33" r="9" fill="#84e0d1" stroke="#102c41" stroke-width="2"/>
+<circle cx="896.59" cy="177.00" r="9" fill="#d3e9ff" stroke="#102c41" stroke-width="2"/>
+<circle cx="885.43" cy="113.68" r="9" fill="#84e0d1" stroke="#102c41" stroke-width="2"/>
+<circle cx="917.58" cy="57.99" r="9" fill="#d3e9ff" stroke="#102c41" stroke-width="2"/>
+</svg>
