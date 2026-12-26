@@ -1,92 +1,90 @@
-![Evyavan Choudhary · Electrical Engineering · Georgia Institute of Technology. An alternating nine-cycle with the exceptional vertex in gold.](nine-cycle.svg)
+![Evyavan Choudhary · Electrical Engineering at Georgia Tech](nine-cycle.svg)
 
-I’m an electrical engineering undergraduate at Georgia Tech. I study how much information can be transmitted, reconstructed, or inferred when a system has limited bandwidth, precision, or access to measurements. My work combines mathematical proofs, computer-assisted verification, and circuit models.
+I’m an electrical engineering undergraduate at Georgia Tech.
 
-**[Math-Research](https://github.com/evch40/Math-Research)** · [Selected papers](#selected-papers) · [Circuits and devices](#circuits-and-devices) · [Mathematical results](#mathematical-results) · [Formal proofs](#formal-proofs-and-collaborative-work)
+[**Math-Research**](https://github.com/evch40/Math-Research)　·　[Networks](#networks-and-information-theory)　·　[Signal processing](#signal-processing)　·　[Microelectronics](#microelectronics-and-circuits)　·　[Quantum optics](#quantum-optics)　·　[Discrete mathematics](#discrete-mathematics)
 
-## Selected papers
+## Networks and information theory
 
-### When Does Sperner Capacity Exceed Two?
+**[Optimal network reliability](https://github.com/evch40/Math-Research/tree/main/corank-six-reliability)**  
+When links fail independently with a common probability strictly between zero and one, every optimal network with six links beyond a spanning tree is a balanced weak subdivision of the Petersen graph. With [seven extra links](https://github.com/evch40/Math-Research/tree/main/corank-seven-reliability), exactly 100 edge budgets admit a multigraph that is optimal at every such probability.
 
-*Submitted to IEEE Transactions on Information Theory*
+**[The cost of greedy network design](https://github.com/evch40/Math-Research/tree/main/kirchhoff)**  
+For an *n*-vertex graph, the worst-case ratio of greedy to optimal total effective resistance grows as *n*<sup>1/4</sup> when adding two links. For every fixed budget of three or more links, it grows as √*n*.
 
-I proved that a finite nonempty loopless directed graph has nonlogarithmic Sperner capacity greater than two **if and only if it contains an alternating odd cycle**. This answers a question of Csonka and Simonyi for every odd length and gives a linear-time decision algorithm.
+**[Alternating odd cycles and Sperner capacity](https://github.com/evch40/Math-Research/tree/main/alternating-cycles)**  
+A finite nonempty loopless digraph has nonlogarithmic Sperner capacity greater than two exactly when it contains an alternating odd cycle. The criterion gives a linear-time decision algorithm. The [nine-cycle construction](https://github.com/evch40/Math-Research/tree/main/alternating-cycles/Lean) yields 257 ordered codewords in eight coordinates.
 
-The nine-cycle in the banner illustrates the construction. Every vertex except the gold one is a source or a sink. On this graph, eight coordinates suffice for **257 ordered codewords**, one more than the binary count of 256.
+**[Kneser graphs and symmetric shifts](https://github.com/evch40/Math-Research/tree/main/kneser-shifts)**  
+The Kneser graph KG(*n*, *k*) admits a homomorphism to a symmetric shift graph exactly when *n* ≤ 2*k* + 1. Consequently, every orientation of a four-chromatic Kneser graph contains an alternating odd cycle.
 
-[Proof and construction](https://github.com/evch40/Math-Research/tree/main/alternating-cycles) · [Lean formalization](https://github.com/evch40/Math-Research/tree/main/alternating-cycles/Lean) · [Certificate checker](https://github.com/evch40/Math-Research/blob/main/alternating-cycles/verify.py) · [Original nine-cycle result](https://github.com/evch40/Math-Research/tree/main/sperner-nine)
+**[Multichannel conflict-avoiding codes](https://github.com/evch40/Math-Research/tree/main/multichannel-codes)**  
+I proved the upper bound in Wong et al.’s asymptotic capacity conjecture for every fixed channel count *M* and weight *w* ≥ *M* ≥ 2. Matching constructions cover the full range *M* ≤ *w* ≤ 2*M*.
 
-### Real Zeros of Rotated Wave Functions Characterize Non-Gaussian Pure States
+## Signal processing
 
-*Submitted to Physical Review Letters*
+**[Spectrogram inversion in arbitrary dimension](https://github.com/evch40/Math-Research/tree/main/spectrogram)**  
+A single fixed window suffices to recover every square-integrable complex signal up to global phase in the limit of increasingly fine measurement grids. Reconstruction from *K* intensity samples takes O(*K* log *K*) arithmetic operations in fixed dimension.
 
-For a pure state of one optical mode with finite mean photon number, I proved that **non-Gaussianity is equivalent to a zero in some quadrature probability density**. I also showed why counting real-axis crossings can misidentify stellar rank. States of ranks two and four can each produce eight crossings per rotation, even with widely separated roots. At sufficiently large quadrature outcomes, phase winding recovers the finite rank exactly.
+**[Zeros of Hermite spectrograms](https://github.com/evch40/Math-Research/tree/main/hermite-windows)**  
+Every nonzero square-integrable signal on the line has a short-time Fourier transform zero for each Hermite window of positive index. Equivalently, every square-integrable eigenfunction in a higher planar Landau level vanishes somewhere.
 
-[Manuscript](https://github.com/evch40/real-zeros-rotated-wave-functions/blob/main/paper/RealZerosPRL.pdf) · [Supplement](https://github.com/evch40/real-zeros-rotated-wave-functions/blob/main/paper/Supplement.pdf) · [Verification](https://github.com/evch40/real-zeros-rotated-wave-functions) · [Original analysis](https://github.com/evch40/Math-Research/tree/main/real-zeros)
+**[Sampling at the quarter-grid jitter limit](https://github.com/evch40/Math-Research/blob/main/quarter-grid-oversampling/QuarterJitter.pdf)**  
+For *d* consecutive Fourier modes and *m* samples displaced by at most a quarter interval, the worst inverse gain grows as 1 + log(*m*/(*m* − *d* + 1)). A fixed fraction of extra samples keeps the gain bounded.
 
-### Fundamental Limits of Input Dithering in First-Order Sigma–Delta Modulation
+**[Error rates in one-bit quantization](https://github.com/evch40/Math-Research/tree/main/periodic-sigma-delta)**  
+A fixed biased sinusoid gives a mean-square error exponent of 8/3 in an ideal first-order sigma–delta loop, disproving a proposed near-cubic rate for all periodic inputs. Averaging over a range of constant offsets restores cubic decay under the stated hypotheses.
 
-*Research manuscript*
+**[Optimal refresh intervals for input dither](https://github.com/evch40/sigma-delta-dithering)**  
+For fixed linear reconstruction and exact subtraction, holding each independent draw for a number of samples proportional to the reciprocal of the normalized swing achieves the optimal worst-case error rate. With uncertain gain, regular refreshes also reduce the required calibration precision.
 
-Two dither sources with identical voltage distributions can produce different error rates. For a fixed linear reconstruction filter and exact subtraction, I derived matching worst-case bounds for every interval between independent draws. Holding each draw for a number of samples proportional to the reciprocal of the normalized voltage swing attains the optimal error rate. With uncertain gain, refreshing the dither also relaxes the calibration precision needed to retain that rate.
+## Microelectronics and circuits
 
-[Reproduce the experiments](https://github.com/evch40/sigma-delta-dithering) · [Numerical results](https://github.com/evch40/sigma-delta-dithering/tree/main/reference) · [Earlier periodic-input analysis](https://github.com/evch40/Math-Research/tree/main/periodic-sigma-delta)
+**[Chiplet interconnect repair](https://github.com/evch40/Math-Research/blob/main/chiplet-repair/ChipletRepair.pdf)**  
+An interleaved design tolerates *t* square clusters of open connections of side *k* using *t* × *k*² spare pads and *t* alternatives per signal. Both counts are optimal for known faults and one-hop switching when the array accommodates *t* disjoint clusters.
 
-## Circuits and devices
+**[Repeated wafer probing](https://github.com/evch40/Math-Research/tree/main/repeated-wafer-probing)**  
+On a 31 × 31 wafer model, alternating two optimal probe charts reduces the maximum two-pass contact count from four to three without additional touchdowns. The exact minimum over *r* passes is ⌈3*r*/2⌉.
 
-These studies give design bounds under explicit mathematical models. The numerical examples use simulations or published benchmarks.
+**[Boundary diagnosis of resistive meshes](https://github.com/evch40/Math-Research/tree/main/resistive-mesh)**  
+One perimeter current pattern and three weighted voltage readings locate a single damaged bond of unknown severity in an ideal square mesh. Two patterns and twelve readings locate up to two faults that leave the mesh connected.
 
-| Research problem | Main finding |
-| :--- | :--- |
-| [Chiplet interconnect repair](https://github.com/evch40/Math-Research/blob/main/chiplet-repair/ChipletRepair.pdf) | To tolerate t square failures of side k in a rectangular pad array, an interleaved design needs only t × k² spares and t alternatives per signal. Both counts are optimal for known faults and one-hop switching when t disjoint squares fit. |
-| [Repeated wafer probing](https://github.com/evch40/Math-Research/tree/main/repeated-wafer-probing) | On a 31 × 31 wafer model, alternating two optimal probe charts reduces the worst two-pass contact count from four to three without additional touchdowns. |
-| [Fault localization in resistive meshes](https://github.com/evch40/Math-Research/tree/main/resistive-mesh) | One perimeter current pattern and three weighted voltage measurements locate a single damaged bond of unknown severity in an ideal square grid. |
-| [Thermal sensing in stacked chips](https://github.com/evch40/Math-Research/tree/main/stacked-chip-thermal) | In a three-tier diffusion model, embedded thermometers avoid a logarithmic error penalty that persists with regional power meters as sensor pitch shrinks. |
-| [Power distribution networks](https://github.com/evch40/Math-Research/tree/main/pdn-impedance-qualification) | In a PCB simulation, I found a violation of a 50 mΩ impedance limit between sampled frequencies and developed a procedure to certify the entire band. |
-| [Robust Bode–Fano matching](https://github.com/evch40/Math-Research/blob/main/robust-bode-fano/RobustFano.pdf) | For uncertain parallel RC loads, I derived the first-order reduction in achievable return loss from using one fixed matching network across the entire tolerance set. |
+**[Thermal sensing in stacked chips](https://github.com/evch40/Math-Research/tree/main/stacked-chip-thermal)**  
+In a three-tier heat-diffusion model, estimates of buried logic temperatures from regional power measurements incur a logarithmic error penalty at fine sensor pitch. Embedded thermometers avoid this penalty.
 
-## Mathematical results
+**[Robust Bode–Fano matching](https://github.com/evch40/Math-Research/blob/main/robust-bode-fano/RobustFano.pdf)**  
+For a parallel RC load with uncertain conductance and capacitance, the tightest bound obtained by matching each load separately overestimates the return loss achievable with a single passive lossless network. I derived the first-order gap for small tolerances.
 
-### Information theory and networks
+## Quantum optics
 
-- **[Kneser graphs and symmetric shifts](https://github.com/evch40/Math-Research/tree/main/kneser-shifts).** I proved that KG(n, k) maps to a symmetric shift graph exactly when n ≤ 2k + 1. In particular, every orientation of a four-chromatic Kneser graph contains an alternating odd cycle.
-- **[Network reliability](https://github.com/evch40/Math-Research/tree/main/corank-six-reliability).** Suppose links survive independently with the same probability between zero and one. With six links beyond a spanning tree, every optimal network is a balanced weak subdivision of the Petersen graph. With [seven redundant links](https://github.com/evch40/Math-Research/tree/main/corank-seven-reliability), exactly 100 edge budgets admit a design that is optimal for every common edge-survival probability.
-- **[Greedy resistance minimization](https://github.com/evch40/Math-Research/tree/main/kirchhoff).** For minimizing total effective resistance, the worst-case ratio of greedy to optimal cost grows as the fourth root of the number of vertices for two links and as the square root for every fixed budget of at least three.
-- **[Multichannel conflict-avoiding codes](https://github.com/evch40/Math-Research/tree/main/multichannel-codes).** I proved the upper bound in Wong et al.’s asymptotic capacity conjecture for every fixed channel count from two through the code weight. Matching constructions cover, in particular, weights up to twice the channel count in this range.
+**[Indistinguishable states in homodyne tomography](https://github.com/evch40/Math-Research/tree/main/finite-energy-pauli)**  
+For every finite collection of quadrature angles, there exist orthogonal pure states with identical probability distributions at every chosen angle. Both wave functions and all their derivatives decay faster than any inverse power.
 
-### Signal reconstruction and quantum measurement
+**[Moment thresholds for quantum tomography](https://github.com/evch40/Math-Research/tree/main/rank-moments)**  
+For a nondense set of directions whose closure has positive measure, the sharp moment order for distinguishing two states of rank at most *r* is 2*r* − 2. It rises to 2*r* − 1 when the competing state has unrestricted rank.
 
-- **[One-bit quantization](https://github.com/evch40/Math-Research/tree/main/periodic-sigma-delta).** In an ideal first-order sigma–delta loop, a fixed biased sinusoid gives a mean-square error exponent of 8/3, contradicting a proposed near-cubic rate for every periodic input.
-- **[Spectrogram inversion](https://github.com/evch40/Math-Research/tree/main/spectrogram).** One fixed window and increasingly fine intensity measurements recover every square-integrable complex signal up to global phase in the limit, in any dimension.
-- **[Hermite windows and Landau levels](https://github.com/evch40/Math-Research/tree/main/hermite-windows).** Every nonzero square-integrable signal on the line has a short-time Fourier zero for each positive-index Hermite window. Equivalently, every square-integrable eigenfunction in a higher planar Landau level has a zero.
-- **[Limits of homodyne tomography](https://github.com/evch40/Math-Research/tree/main/finite-energy-pauli).** For any finite set of angles, I constructed orthogonal pure states with smooth, rapidly decaying wave functions that give identical distributions at every selected angle.
-- **[Binary witnesses of non-Gaussianity](https://github.com/evch40/Math-Research/tree/main/two-bins).** Two conjugate settings chosen for the target state, each returning one bit per joint outcome, suffice to separate any finite-energy non-Gaussian pure state of finitely many modes from all Gaussian mixtures.
+**[Real zeros of rotated wave functions](https://github.com/evch40/real-zeros-rotated-wave-functions)**  
+A pure state of one optical mode with finite mean photon number is non-Gaussian exactly when some quadrature density has a real zero. For finite stellar rank, phase winding at sufficiently large quadrature outcomes determines the rank uniquely.
 
-## Formal proofs and collaborative work
+**[Two binary measurements of non-Gaussianity](https://github.com/evch40/Math-Research/tree/main/two-bins)**  
+Two conjugate settings chosen for the target state, with one bit per joint outcome, suffice to distinguish any finite-energy non-Gaussian pure state of finitely many modes from all Gaussian mixtures. No fixed conjugate pair works for every target.
+
+## Discrete mathematics
 
 **[Universal binary test patterns](https://github.com/evch40/Universal-binary-test-pattern-generation)** · [Lean proof](https://github.com/evch40/Universal-binary-test-pattern-generation/blob/main/Main.lean)  
-One infinite stream contains every n-bit word within its first 2<sup>n+1</sup> bits, simultaneously for every positive n. The construction lets a single test sequence exercise registers of different widths.
+A single infinite binary sequence contains every *n*-bit word within its first 2<sup>n+1</sup> bits, simultaneously for all positive integers *n*.
 
-**[Erdős Problem 949](https://github.com/evch40/erdos-949-rational-traces)** · [Companion Lean theorem](https://github.com/evch40/dyadic-directions-lean)  
-In a forcing extension with a singular continuum, I characterized which finite patterns occur in continuum many translates inside a particular sum-free set. The criterion uses the rational convex hull and distinguishes this construction from Neroli’s dyadic example.
+**[Rational traces of sum-free sets · Erdős 949](https://github.com/evch40/erdos-949-rational-traces)** · [Companion theorem in Lean](https://github.com/evch40/dyadic-directions-lean)  
+In a forcing extension with a singular continuum, I characterized the finite patterns that have continuum many translates in a particular sum-free set. The criterion uses the rational convex hull and distinguishes this construction from Neroli’s dyadic example.
+
+**[Odd cycles in four-colorings · Erdős 609](https://github.com/evch40/Math-Research/tree/main/erdos-609)**  
+I gave a structural proof of the known value *f*(4) = 7 using graph homomorphisms and local contractions in place of SAT certificates.
 
 **[Carry-free factorial sums · OEIS A279732](https://github.com/evch40/OEIS-A279732)** · [Lean proof](https://github.com/evch40/OEIS-A279732/blob/main/proofs/oeis-a279732.R1.H2.R1.H2.lean)  
-I supplied the final forcing argument in a collaborative proof that the greedy carry-free sum in factorial base lands one below a factorial infinitely often.
-
-**[Erdős Problem 609](https://github.com/evch40/Math-Research/tree/main/erdos-609)**  
-I gave a structural proof of the previously established four-color value f(4) = 7, avoiding the use of SAT certificates.
-
-<details>
-<summary><strong>Further projects and open questions</strong></summary>
-
-- [Self-consistent skylines](https://github.com/evch40/OEIS-A401614-Skyline) — linear growth bounds and a restricted shortening theorem.
-- [Prime implicants of Boolean functions](https://github.com/evch40/A109385-Prime-Implicant-Conjecture) — formal reductions of the symmetry conjecture.
-- [Fibonacci numbers in Pascal’s triangle](https://github.com/evch40/A399743) — a reduction to 39 free digits for row 189.
-
-</details>
+I contributed the final step in a collaborative proof that the greedy carry-free sum in factorial base falls one below a factorial infinitely often.
 
 ---
 
-[**Explore the full Math-Research archive**](https://github.com/evch40/Math-Research)
+[Full research archive](https://github.com/evch40/Math-Research)　·　[Self-consistent skylines](https://github.com/evch40/OEIS-A401614-Skyline)　·　[Prime implicants](https://github.com/evch40/A109385-Prime-Implicant-Conjecture)　·　[Pascal’s triangle](https://github.com/evch40/A399743)
 
-*GPT-6.3 Astra, GPT-6.2 Astra, and Codex assisted with research, verification, and writing across these projects.*
+<sub>GPT-6.3 Astra, GPT-6.2 Astra, and Codex assisted with this research.</sub>

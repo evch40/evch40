@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
-<title>Evyavan Choudhary · Electrical Engineering · Georgia Institute of Technology</title>
+<title>Evyavan Choudhary · Electrical Engineering at Georgia Tech</title>
 <desc>An alternating nine-cycle with one vertex of mixed orientation marked in gold.</desc>
 <defs>
 <linearGradient id="bg"><stop stop-color="#0b192d"/><stop offset="1" stop-color="#123549"/></linearGradient>
@@ -7,10 +7,8 @@
 </defs>
 <rect width="1200" height="260" rx="12" fill="url(#bg)"/>
 <path d="M760 0H1200V260H760Z" fill="url(#grid)"/>
-<path stroke="#e7b972" stroke-width="4" d="M58 56h54"/>
-<text x="132" y="63" fill="#93e5d9" font-family="Arial, sans-serif" font-size="18" font-weight="bold" letter-spacing="3.7">ELECTRICAL ENGINEERING</text>
-<text x="54" y="144" fill="#f6f7f1" font-family="Georgia, serif" font-size="71" letter-spacing="-2">Evyavan Choudhary</text>
-<text x="58" y="203" fill="#d0deea" font-family="Arial, sans-serif" font-size="27">Georgia Institute of Technology</text>
+<text x="54" y="125" fill="#f6f7f1" font-family="Georgia, serif" font-size="71" letter-spacing="-2">Evyavan Choudhary</text>
+<text x="58" y="185" fill="#99e1d6" font-family="Arial, sans-serif" font-size="31">Electrical Engineering at Georgia Tech</text>
 <circle cx="978" cy="130" r="56" stroke="#79d8cf" fill="none" opacity=".24"/>
 <circle cx="978" cy="130" r="94" stroke="#79d8cf" fill="none" opacity=".24"/>
 <circle cx="978" cy="130" r="128" stroke="#79d8cf" fill="none" opacity=".24"/>
